@@ -125,6 +125,38 @@ input,select,textarea{font:inherit;background:var(--bg);color:var(--text);border
 .lofti .st button,.loftbort{width:44px;height:44px;border:1px solid #3A4450;border-radius:50%;background:none;font-size:19px;color:var(--cream)}
 .kraft{margin:0 0 14px}.kraft .muted{font-size:11.5px;margin:6px 7px 0}
 .lapp{position:relative;border:1px solid var(--line2);border-left:3px solid var(--c);border-radius:6px;background:rgba(7,9,12,.38);padding:10px 12px;margin:0 0 10px}.lapp.klar{opacity:.65}.lapp .lt{display:block;width:100%;background:none;border:none;padding:0;text-align:left;color:inherit;font:inherit}.lapp .typ{display:flex;justify-content:space-between;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--c)}.lapp .lt b{display:block;font:500 21px/1.15 var(--serif);color:var(--cream);margin-top:2px}.lapp .ls{display:flex;align-items:center;gap:12px;min-height:46px;margin:2px 0 6px}.lapp .st{flex:1;min-width:0;font-size:14px;line-height:1.35;color:var(--cream)}.lapp .st>span{display:block}.lapp .st .muted{font-size:12px}.lapp .lg{width:44px;height:44px;flex:none;border-radius:50%;border:1.5px solid var(--c);background:rgba(7,9,12,.5);color:var(--c);display:flex;align-items:center;justify-content:center;font-size:17px}.lapp .lg.on{background:var(--gold);border-color:var(--gold);color:#07090C}.lapp .lb{display:flex;align-items:center;gap:8px}.lapp .lb .bar{flex:1;height:4px}.lapp .lb .muted{font-size:11px}.tavla .tl{display:block;width:100%;min-height:44px;background:none;border:none;color:var(--gold);font:inherit;font-size:13px}.senare .loft{opacity:.62}.dagdel{margin-top:12px}.dagdel>button{display:flex;align-items:center;gap:10px;width:100%;min-height:46px;padding:0;background:none;border:none;color:var(--cream);text-align:left}.dagdel>button>.serif{font-size:20px;flex:1}.dagdel .m .serif{font-size:20px}.dagdel>.bar{display:block;height:3px;margin-bottom:4px}.edr{border-top:1px solid var(--line2)}.edh{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:56px;padding:6px 0;background:none;border:none;text-align:left}.edh b{display:block;font:500 19px/1.15 var(--serif);color:var(--cream)}.edh .muted{font-size:12.5px}.tid{gap:6px}.fors.tid button{padding:0 12px;font-size:13.5px}.fors.tid button.on{background:var(--gold);border-color:var(--gold);color:#07090C}.vdag{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}.vdag button{height:44px;padding:0;border:1px solid #3A4450;border-radius:8px;background:none;color:var(--muted);font:inherit;font-size:14px}.vdag button.on{background:var(--gold);border-color:var(--gold);color:#07090C}
+.ogonblick{position:fixed;inset:0;z-index:99;pointer-events:none;display:flex;flex-direction:column;align-items:center;justify-content:center;padding-bottom:12vh;text-align:center;background:radial-gradient(circle 300px at 50% 44%,rgba(5,6,9,.97) 0,rgba(5,6,9,.94) 52%,rgba(5,6,9,.72) 82%,rgba(5,6,9,.62) 100%);animation:ogon 1.8s ease both}.ogduk{display:block;width:280px;height:280px}.ogduk~.ogtext{margin-top:-4px}.ogtext{position:relative;display:flex;flex-direction:column;align-items:center;text-shadow:0 2px 14px #000,0 0 4px #000}
+@keyframes ogon{0%{opacity:0}9%{opacity:1}82%{opacity:1}100%{opacity:0}}
+.ogonblick b{font:500 32px/1.1 var(--serif);color:var(--cream);margin-top:10px;animation:ogtxt .45s .25s ease both}.ogonblick .r{font-size:14px;color:var(--muted);margin-top:4px;animation:ogtxt .45s .32s ease both}.ogonblick .n{margin-top:10px;font-size:14px;color:var(--gold);border:1px solid var(--gold);border-radius:20px;padding:4px 14px;animation:ogtxt .45s .45s ease both}
+@keyframes ogtxt{from{opacity:0;transform:translateY(8px)}}
+.tkn{position:relative;width:190px;height:190px}.tkn::before{content:'';position:absolute;inset:-30px;border-radius:50%;background:radial-gradient(circle,var(--c),transparent 66%);opacity:.2;animation:ogglod .9s ease both}@keyframes ogglod{from{opacity:0;transform:scale(.4)}60%{opacity:.34}}
+.tkn svg{position:relative;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 0 7px color-mix(in srgb,var(--c) 55%,transparent))}
+.tkn path{fill:var(--c);fill-opacity:var(--f);stroke:var(--c);stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1.02;animation:ogrita .5s calc(var(--i)*.07s) ease-out both,ogfyll .4s calc(.25s + var(--i)*.07s) ease both;transform-box:fill-box;transform-origin:center}
+.tkn text{font-size:58px;fill:var(--c);animation:ogtand .5s .25s ease both;transform-box:fill-box;transform-origin:center}
+@keyframes ogrita{from{stroke-dashoffset:1.02}to{stroke-dashoffset:0}}@keyframes ogfyll{from{fill-opacity:0}}@keyframes ogtand{0%{opacity:0;transform:scale(.2)}60%{opacity:1;transform:scale(1.14)}100%{transform:scale(1)}}
+.tkn .tand{stroke-dasharray:none;animation:ogtand .5s .38s cubic-bezier(.2,.8,.3,1) both}.tkn .sen{animation:ogrita .55s .32s ease-out both,ogfyll .4s .6s ease both}
+.tkn .vax{stroke-dasharray:none;transform-origin:50% 100%;animation:ogvax .65s .2s cubic-bezier(.2,.8,.3,1.2) both}@keyframes ogvax{from{opacity:0;transform:scale(.1)}}
+.tkn .stig{animation:ogrita .6s .2s ease-out both,ogstig 1.2s .2s ease-out both}@keyframes ogstig{from{transform:translateY(10px)}to{transform:translateY(-9px)}}
+.tkn .slag{stroke-dasharray:none;transform-origin:100% 0;animation:ogslag .34s .12s cubic-bezier(.7,0,1,.6) both}@keyframes ogslag{from{transform:rotate(58deg)}}
+.tkn .andas{stroke-dasharray:none;animation:ogandas 1.4s ease-in-out both}@keyframes ogandas{0%{opacity:0;transform:scale(.35)}50%{opacity:1;transform:scale(1.14)}100%{transform:scale(.8)}}
+.tkn .snurr{animation:ogrita .5s ease-out both,ogsnurr 1.4s ease-out both}@keyframes ogsnurr{from{transform:rotate(-70deg)}}
+.tkn .sla{animation:ogrita .4s ease-out both,ogfyll .3s .2s ease both,ogsla 1.1s .3s ease-in-out both}@keyframes ogsla{0%,40%,80%,100%{transform:scale(1)}18%,58%{transform:scale(1.1)}}
+.tkn .gung{animation:ogrita .6s calc(var(--i)*.08s) ease-out both,oggung 1.4s ease-in-out both}@keyframes oggung{from{transform:translateX(-10px)}60%{transform:translateX(6px)}}
+.tkn .darr{animation:ogrita .3s ease-out both,ogdarr .12s .3s linear 7 alternate}@keyframes ogdarr{from{transform:translateX(-1.4px)}to{transform:translateX(1.4px)}}
+.tkn .nal{stroke-dasharray:none;animation:ognal 1.1s cubic-bezier(.3,.9,.3,1) both}@keyframes ognal{0%{transform:rotate(-150deg)}45%{transform:rotate(24deg)}72%{transform:rotate(-9deg)}}
+.tkn .vagning{animation:ogrita .45s ease-out both,ogfyll .3s .2s both,ogvag 1.2s ease-out both;transform-origin:50% 0}@keyframes ogvag{0%{transform:rotate(-13deg)}40%{transform:rotate(8deg)}72%{transform:rotate(-3deg)}}
+.tkn .fall{stroke-dasharray:none;animation:ogfall .5s .25s cubic-bezier(.4,0,.7,1) both}@keyframes ogfall{from{opacity:0;transform:translateY(-30px)}to{transform:translateY(12px)}}
+.tkn .fx{position:absolute;left:50%;top:50%}.tkn .fx i{position:absolute;font-style:normal;opacity:0;animation-fill-mode:both;animation-delay:var(--dl);width:var(--s);height:var(--s);margin:calc(var(--s)/-2);border-radius:50%;background:var(--c)}
+.fx.gnist i{animation:ogut .75s calc(.38s + var(--dl)*.3) cubic-bezier(.1,.7,.3,1) both;box-shadow:0 0 8px var(--c)}@keyframes ogut{0%{opacity:0;transform:rotate(var(--v)) translateY(-14px)}15%{opacity:1}100%{opacity:0;transform:rotate(var(--v)) translateY(calc(var(--d)*-1)) scale(.3)}}
+.fx.sno i{border-radius:1px;animation:ogsno 1.2s var(--dl) ease-out both;background:#E6F6FF!important}@keyframes ogsno{0%{opacity:0;transform:rotate(var(--v)) translateY(-34px) rotate(0)}25%{opacity:.95}100%{opacity:0;transform:rotate(calc(var(--v) + 40deg)) translateY(calc(var(--d)*-1.05)) rotate(180deg)}}
+.fx.yr i{animation:ogyr .9s calc(.35s + var(--dl)) ease-out both;background:#F2FAFF!important}@keyframes ogyr{0%{opacity:0;transform:translate(0,40px)}20%{opacity:.9}100%{opacity:0;transform:translate(calc(var(--x)*1.3),calc(30px + var(--y)*.25))}}
+.fx.glod i,.fx.upp i,.fx.runor i,.fx.noter i{animation:ogupp 1.15s var(--dl) ease-out both}.fx.glod i{box-shadow:0 0 8px #F2A24A;background:#F7B860!important}@keyframes ogupp{0%{opacity:0;transform:translate(calc(var(--x)*.4),34px)}25%{opacity:.95}100%{opacity:0;transform:translate(calc(var(--x)*.9),var(--y))}}
+.fx.runor i,.fx.noter i{background:none!important;width:auto;height:auto;color:var(--c);font-size:20px}
+.fx.anga i{width:26px;height:26px;margin:-13px;filter:blur(9px);background:#F3E3D2!important;animation:oganga 1.3s var(--dl) ease-out both}@keyframes oganga{0%{opacity:0;transform:translate(calc(var(--x)*.3),14px) scale(.6)}35%{opacity:.4}100%{opacity:0;transform:translate(calc(var(--x)*.5),-105px) scale(2)}}
+.fx.ring i{width:120px;height:120px;margin:-60px;background:none!important;border:1.5px solid var(--c);animation:ogring 1.2s calc(.15s + var(--dl)) ease-out both}@keyframes ogring{0%{opacity:0;transform:scale(.4)}20%{opacity:.7}100%{opacity:0;transform:scale(1.75)}}
+.fx.stjarnor i{animation:ogblink .8s calc(.2s + var(--dl)) ease both;left:var(--x);top:calc(var(--y) + 60px);background:#F6E7B8!important}@keyframes ogblink{0%,100%{opacity:0;transform:scale(.3)}50%{opacity:1;transform:scale(1)}}
+.fx.stralar i{width:2px;height:22px;margin:-11px -1px;border-radius:2px;animation:ogstral .9s .3s ease-out both}@keyframes ogstral{0%{opacity:0;transform:rotate(var(--v)) translateY(-70px) scaleY(.2)}35%{opacity:.75}100%{opacity:0;transform:rotate(var(--v)) translateY(-112px)}}
+@media (prefers-reduced-motion:reduce){.ogonblick,.ogonblick *,.ogonblick *::before{animation:none!important}.tkn .fx{display:none}}
 .vaxt{position:fixed;left:50%;bottom:104px;width:min(340px,calc(100vw - 32px));transform:translateX(-50%);z-index:99;pointer-events:none;background:rgba(11,14,18,.96);border:1px solid rgba(232,194,106,.45);border-radius:12px;padding:14px 16px;box-shadow:0 12px 40px rgba(0,0,0,.6);animation:vxin 3.6s ease both}
 .vaxt .h{display:flex;justify-content:space-between;font-size:13px;color:var(--gold);margin-bottom:10px}.vx{margin:0 0 12px}.vx .t{display:flex;justify-content:space-between;align-items:baseline}.vx .t b{font:500 20px/1.1 var(--serif);color:var(--cream)}.vx .t span{font-size:12.5px;color:var(--c)}.vx .t .upp{color:var(--gold);font-weight:600}
 .vx p,.vaxt .mer{font-size:12.5px;color:var(--muted);margin:2px 0 7px}.vb{position:relative;height:8px;border-radius:4px;background:#161C24;overflow:hidden}.vb i,.vb u{position:absolute;top:0;bottom:0;background:var(--c)}.vb i{left:0;opacity:.65}.vb u{transform-origin:left;background:linear-gradient(90deg,var(--c),#FFF3C4);box-shadow:0 0 10px var(--c);animation:vxbar 1s .35s cubic-bezier(.2,.7,.2,1) both}
@@ -4037,16 +4069,292 @@ document.addEventListener('change',e=>{const d=e.target.dataset&&e.target.datase
 document.addEventListener('input',e=>{if(e.target.id==='jtBankSok'){jtSok=e.target.value;const L=document.getElementById('jtBankLista');if(!L)return;const tmp=document.createElement('div');tmp.innerHTML=jtBanken();L.innerHTML=tmp.querySelector('#jtBankLista').innerHTML;trDom(L);return}
  if(e.target.id!=='jtSok')return;jtSok=e.target.value;const L=document.getElementById('jtLista');if(!L)return;const tmp=document.createElement('div');tmp.innerHTML=jtKatalog();L.innerHTML=tmp.querySelector('#jtLista').innerHTML;trDom(L)});
 
-// ---------- Kärnloopen: det ska kännas när man gör något ----------
-// Ögonblicket efter bocken: det du byggde växer framför dig, och orken rör sig. Jämför läget med och utan den nya raden.
-function loggFx(act){try{const a=ACTS[act];if(!a)return;const xp=Object.values(a.e||{}).reduce((x,y)=>x+y,0),G=ger(act);
- const efter=byggAllt(),ny=S.log.pop();let fore;try{fore=byggAllt()}finally{S.log.push(ny)}
- const K=Object.keys(G).sort((x,y)=>G[y]-G[x]),rad=K.slice(0,3).map(k=>{const I=byggInfo(k),A=byggNiva(fore[k]),B=byggNiva(efter[k]),upp=B.lv>A.lv,fr=upp?0:A.p*100,till=B.p*100;
-  return `<div class="vx" style="--c:${I[3]}"><div class="t"><b>${esc(I[0])}</b><span class="${upp?'upp':''}"><i style="font-style:normal">Nivå ${B.lv}</i>${upp?' ▲':''}</span></div><p>↔ <span>${esc(I[1])}</span></p><div class="vb"><i style="width:${fr.toFixed(1)}%"></i><u style="left:${fr.toFixed(1)}%;width:${Math.max(1.5,till-fr).toFixed(1)}%"></u></div></div>`}).join('');
- document.querySelectorAll('.vaxt').forEach(x=>x.remove());const el=document.createElement('div');el.className='vaxt';el.setAttribute('role','status');
- el.innerHTML=`<div class="h"><span>${esc(kortNamn(act))}</span><span>+${xp} XP</span></div>${rad}${K.length>3?`<p class="mer">+ <span>${K.slice(3).map(k=>`<span>${esc(byggInfo(k)[0])}</span>`).join(', ')}</span></p>`:''}${HEDER.includes(act)?`<p class="heder"><span aria-hidden="true">ᛏ</span> <span>Äran stiger</span></p>`:''}${delRad(act)}`;
+// ---------- Tecknet: ett ögonblick av det du just gjorde ----------
+// Varje gärning får en symbol som tecknas upp och lever till i drygt en sekund. Inga staplar, inget att läsa igenom.
+const OGTKN=(()=>{const P=(d,o)=>({d,...o}),C=(x,y,r)=>`M${x-r} ${y}a${r} ${r} 0 1 0 ${2*r} 0a${r} ${r} 0 1 0 ${-2*r} 0`,E=(x,y,a,b)=>`M${x-a} ${y}a${a} ${b} 0 1 0 ${2*a} 0a${a} ${b} 0 1 0 ${-2*a} 0`,
+ rot=(n,f)=>Array.from({length:n},(_,i)=>f(i*2*Math.PI/n)).join(''),q=n=>n.toFixed(1),pt=(r,a)=>q(60+r*Math.sin(a))+' '+q(60-r*Math.cos(a)),
+ FLINGA=rot(6,a=>`M${pt(20,a)}L${pt(48,a)}M${pt(32,a)}L${pt(41,a-.3)}M${pt(32,a)}L${pt(41,a+.3)}M${pt(41,a)}L${pt(47,a-.16)}M${pt(41,a)}L${pt(47,a+.16)}`),
+ LAGA='M60 80c-10 0-16-7-16-15 0-10 9-14 11-24 1 8 5 10 7 13 2-4 1-10-1-15 9 5 15 15 15 26 0 9-6 15-16 15z',
+ STJ=(x,y,r)=>`M${x} ${y-r}q${r*.12} ${r*.88} ${r} ${r}q${-r*.88} ${r*.12} ${-r} ${r}q${-r*.12} ${-r*.88} ${-r} ${-r}q${r*.88} ${-r*.12} ${r} ${-r}z`,
+ ANG='M42 52c-7-8 7-14 0-24M60 48c-7-8 7-16 0-28M78 52c-7-8 7-14 0-24',BERG='M12 94 46 36l12 19 12-16 38 55z',HJ='M60 96C30 74 22 60 24 46c2-16 24-20 36-3 12-17 34-13 36 3 2 14-6 28-36 50z';
+ return {
+ kallbad:['#9FDCF5','sno',[P(FLINGA),P(LAGA,{c:'#F4894A',k:'tand'})]],
+ kyla:['#9FDCF5','sno',[P(FLINGA),P(C(60,60,9))]],
+ bastu:['#F0905A','anga',[P(E(42,90,20,11),{f:.22}),P(E(80,91,19,10),{f:.22}),P(E(61,73,18,10),{f:.3}),P(ANG,{c:'#F3E3D2',k:'stig'})]],
+ stad:['#F2B45C','gnist',[P('M28 72h62c0 9-10 12-20 12v8h9v8H41v-8h9v-8c-12 0-22-4-22-12z',{f:.12}),P('M45 47h20v22H45zM65 58l42-8',{c:'#F1E6C8',k:'slag'})]],
+ fasta:['#C9B8F0','glod',[P('M60 18a42 42 0 1 1-.1 0',{w:2.6}),P(LAGA,{c:'#F2C46A',k:'tand'})]],
+ skidor:['#CFE6F5','yr',[P(BERG),P('M56 52c20 9-16 14 2 23s-10 11 6 19',{c:'#E8C26A',w:2.2,k:'sen'})]],
+ grodd:['#8FCB7F','upp',[P('M34 98h52'),P('M60 98V52'),P('M60 64c0-18 11-29 31-29 0 20-13 29-31 29z',{f:.25,k:'vax'}),P('M60 80c0-14-10-23-27-23 0 16 10 23 27 23z',{f:.25,k:'vax'})]],
+ lotus:['#D9C7F5','ring',[P('M60 86c-12-12-12-32 0-48 12 16 12 36 0 48z',{f:.2}),P('M60 86c-20-2-31-16-31-36 12 2 20 8 24 14M60 86c20-2 31-16 31-36-12 2-20 8-24 14'),P('M60 86c-24 6-40-4-46-18 8-2 14-1 19 2M60 86c24 6 40-4 46-18-8-2-14-1-19 2')]],
+ bok:['#E8C26A','runor',[P('M60 48c-11-8-25-9-38-6v44c13-3 27-2 38 6 11-8 25-9 38-6V42c-13-3-27-2-38 6z',{f:.1}),P('M60 48v44'),P('M31 54c8-1 14 0 20 3M31 65c8-1 14 0 20 3M89 54c-8-1-14 0-20 3M89 65c-8-1-14 0-20 3',{k:'sen'})]],
+ penna:['#F1E6C8','',[P('M94 18C62 24 44 50 40 82c24-4 48-22 54-64z',{f:.12}),P('M30 98c6-24 24-46 44-58'),P('M30 102c14-6 20 5 32 0s18 3 30-2',{c:'#E8C26A',w:2.2,k:'sen'})]],
+ andning:['#BFE3EA','',[P(C(60,60,14),{k:'andas',f:.3}),P(C(60,60,27),{k:'andas'}),P(C(60,60,41),{k:'andas'})]],
+ vag:['#C8D79A','upp',[P('M12 56h96'),P('M44 56a16 16 0 0 1 32 0',{c:'#F2C46A',f:.3}),P('M57 56c-4 8 16 10 6 19S36 84 30 104M63 56c2 7 24 9 16 19S66 88 74 104',{k:'sen'})]],
+ mane:['#C9D3F2','stjarnor',[P('M70 20a42 42 0 1 0 30 58A36 36 0 0 1 70 20z',{f:.16}),P(STJ(88,38,9),{c:'#F2DFA6',k:'tand'})]],
+ sol:['#F6CB63','',[P(C(60,60,19),{f:.35}),P(rot(12,a=>`M${pt(27,a)}L${pt(a%1.0472<.1||a%1.0472>1?46:38,a)}`),{k:'snurr'})]],
+ solned:['#F2A25C','',[P('M12 72h96'),P('M36 72a24 24 0 0 1 48 0',{f:.3}),P('M60 38V24M36 48 26 38M84 48l10-10M24 84h72M38 95h44',{k:'sen'})]],
+ blixt:['#F9DE7A','gnist',[P('M70 12 34 66h24l-9 42 38-56H63z',{f:.25})]],
+ puls:['#F0716B','',[P(HJ,{f:.12,k:'sla'}),P('M10 62h28l7-15 11 30 9-22 5 7h40',{c:'#FFE3D6',w:2.4,k:'sen'})]],
+ hjarta:['#F19AA6','upp',[P(HJ,{f:.3,k:'sla'})]],
+ svard:['#E9EEF4','gnist',[P('M60 10l7 11v53H53V21z',{f:.14}),P('M60 24v44'),P('M38 74h44M60 74v22M54 100h12',{c:'#E8C26A',w:3}),P(STJ(76,26,11),{c:'#FFF3C4',k:'tand'})]],
+ svardx:['#E9EEF4','gnist',[P('M26 22l52 56M94 22 42 78'),P('M66 88 88 68M80 80l14 16M54 88 32 68M40 80 26 96',{c:'#E8C26A',w:3})]],
+ hjul:['#BFD6E6','',[P(C(60,60,38)+C(60,60,6)),P(rot(10,a=>`M${pt(7,a)}L${pt(37,a)}`),{k:'snurr'})]],
+ berg:['#CFE0C4','upp',[P(BERG),P('M36 53l8 7 7-8 7 6'),P('M46 36V14l18 6-18 7',{c:'#F0716B',f:.3,k:'sen'})]],
+ bage:['#E3C08A','',[P('M44 14c46 16 46 76 0 92',{w:3}),P('M44 14 26 60l18 46',{c:'#F1E6C8'}),P('M26 60h78M94 52l11 8-11 8',{c:'#F1E6C8',k:'sen'})]],
+ stenar:['#C7CBD1','',[P(E(60,92,34,10),{f:.15}),P(E(57,72,25,9),{f:.15}),P(E(62,54,18,8),{f:.15}),P(E(59,39,11,6),{f:.35,k:'tand',c:'#E8C26A'})]],
+ vagor:['#7FC4E0','ring',[P('M10 52c12-15 22-15 33 0s22 15 33 0 22-13 34-4',{k:'gung'}),P('M10 70c12-15 22-15 33 0s22 15 33 0 22-13 34-4',{k:'gung'}),P('M10 88c12-15 22-15 33 0s22 15 33 0 22-13 34-4',{k:'gung'})]],
+ trad:['#9CC98A','upp',[P('M60 84V46M60 62 46 50M60 56l13-12'),P('M60 14c-14 0-20 10-19 17-12 2-17 20-3 27 8 5 36 5 44 0 14-7 9-25-3-27 1-7-5-17-19-17z',{f:.18,k:'vax'}),P('M60 84c-4 10-14 8-24 16M60 84c4 10 14 8 24 16M60 84v20',{c:'#C79A6A',k:'sen'})]],
+ eld:['#F4894A','glod',[P('M60 92c-18 0-28-12-28-26 0-18 16-25 20-43 2 14 9 18 12 23 4-7 2-17-2-26 16 9 27 27 27 46 0 15-11 26-29 26z',{f:.2}),P('M60 90c-8 0-13-6-13-13 0-8 8-12 11-20 7 6 15 12 15 21 0 7-5 12-13 12z',{c:'#F9D56E',f:.35,k:'tand'}),P('M30 104l60-10M30 94l60 10',{c:'#B98455',w:3})]],
+ lyra:['#E8C26A','noter',[P('M36 22c-12 26-6 62 24 68 30-6 36-42 24-68',{w:3}),P('M34 34h52'),P('M50 34v52M60 34v55M70 34v52',{c:'#F1E6C8',k:'darr'}),P('M46 102h28')]],
+ trumma:['#D99A66','ring',[P(C(60,60,36),{f:.12,w:3}),P(rot(8,a=>`M${pt(36,a)}L${pt(28,a)}`)),P('M60 44v32M60 52l12 12M60 52 48 64',{c:'#F1E6C8',k:'sen'})]],
+ pensel:['#F1B8C4','',[P('M98 14 58 62l-9-8L92 10z',{c:'#E3C08A',f:.15}),P('M58 62c4 14-10 20-26 18 8-5 7-10 9-17s8-8 8-9z',{f:.35}),P('M18 98c18-14 28 10 44-2s24-2 40-8',{c:'#F08FA4',w:5,k:'sen'})]],
+ samtal:['#A9D6E5','',[P('M16 28h54v32H42L30 72V60H16z',{f:.14}),P('M78 48h28v34H94v13L80 82H54V67',{c:'#E8C26A',k:'sen'}),P('M28 44h.1M43 44h.1M58 44h.1',{w:5,c:'#F1E6C8',k:'sen'})]],
+ ringar:['#E8C26A','upp',[P(C(45,60,27),{w:3}),P(C(75,60,27),{w:3,c:'#F1C9A0',k:'sen'})]],
+ gava:['#E8A05C','gnist',[P('M26 52h68v48H26zM20 40h80v12H20z',{f:.12}),P('M60 40v60M60 40c-22-2-26-22-12-22 9 0 12 12 12 22zM60 40c22-2 26-22 12-22-9 0-12 12-12 22z',{c:'#F19AA6',k:'sen'})]],
+ brev:['#F1E6C8','upp',[P('M18 34h84v56H18z',{f:.1}),P('M18 34l42 32 42-32'),P(C(60,72,8),{c:'#D9574A',f:.7,k:'tand'})]],
+ hus:['#E3C08A','anga',[P('M16 60 60 22l44 38M28 52v48h64V52',{f:.08}),P('M60 98c-9 0-14-6-14-13 0-8 8-11 10-19 7 5 18 11 18 20 0 7-6 12-14 12z',{c:'#F4894A',f:.4,k:'tand'})]],
+ kittel:['#E8A05C','anga',[P('M26 62h68c2 24-10 38-34 38S24 86 26 62zM20 62h80M40 100l-6 8M80 100l6 8',{f:.15}),P('M42 50c-7-8 7-14 0-24M60 48c-7-8 7-16 0-28M78 50c-7-8 7-14 0-24',{c:'#F3E3D2',k:'stig'})]],
+ ax:['#EBC766','upp',[P('M60 106V34'),P('M60 34c-6-6-6-14 0-22 6 8 6 16 0 22z'+[48,64,80].map(y=>`M60 ${y}c-14 0-20-8-20-18 12 0 20 8 20 18zM60 ${y}c14 0 20-8 20-18-12 0-20 8-20 18z`).join(''),{f:.25,k:'vax'})]],
+ kompass:['#D8C48C','',[P(C(60,60,42)+C(60,60,35)),P('M60 30l9 30-9 30-9-30z',{c:'#F0716B',f:.35,k:'nal'})]],
+ ljus:['#F2D27A','stralar',[P('M50 58h20v42H50zM40 100h40',{c:'#F1E6C8',f:.12}),P('M60 54c-8 0-11-6-11-11 0-8 8-12 11-24 3 12 11 16 11 24 0 5-3 11-11 11z',{f:.5,k:'tand'})]],
+ mynt:['#E8C26A','',[P(E(60,88,28,9),{f:.2}),P(E(60,74,28,9),{f:.2}),P(E(60,60,28,9),{f:.2}),P(E(60,34,28,9),{f:.35,k:'fall'})]],
+ glans:['#DDF1F2','gnist',[P(STJ(56,62,36),{f:.18}),P(STJ(92,30,13),{k:'tand'}),P(STJ(94,90,9),{k:'tand'})]],
+ skold:['#B9C8D8','gnist',[P('M60 12c14 9 26 12 38 12 0 38-10 62-38 82C32 86 22 62 22 24c12 0 24-3 38-12z',{f:.14,w:2.6}),P('M60 90V36M60 36 44 54M60 36l16 18',{c:'#E8C26A',w:3,k:'sen'})]],
+ vagskal:['#E8C26A','',[P('M60 18v80M42 100h36'),P('M24 34h72M24 34 12 66h24zM96 34 84 66h24z',{f:.14,k:'vagning'})]],
+ droppe:['#8FCDEB','ring',[P('M60 14c18 26 28 40 28 55a28 28 0 0 1-56 0c0-15 10-29 28-55z',{f:.2}),P('M46 70c0 9 5 15 13 16',{c:'#F1FAFF',k:'sen'})]],
+ oga:['#CDB8F0','stralar',[P('M12 60c26-34 70-34 96 0-26 34-70 34-96 0z',{f:.08}),P(C(60,60,17),{f:.25}),P(C(60,60,6),{f:.9,c:'#F2DFA6',k:'tand'})]],
+ timglas:['#E3C08A','',[P('M34 16h52M34 104h52M40 16c0 24 16 30 18 44-2 14-18 20-18 44M80 16c0 24-16 30-18 44 2 14 18 20 18 44'),P('M60 60v34M46 102c4-12 24-12 28 0z',{c:'#F2D27A',f:.4,k:'sen'})]],
+ stjarnbild:['#DCE4FA','stjarnor',[P('M22 80 40 52l24 8 18-30 18 14'),P([[22,80,7],[40,52,8],[64,60,7],[82,30,10],[100,44,6]].map(a=>STJ(...a)).join(''),{f:.8,k:'tand',c:'#F6E7B8'})]],
+ tand:['#EAF6F7','gnist',[P('M60 30c-10-9-32-7-32 14 0 18 8 22 10 40 1 14 9 16 12 2 2-12 4-18 10-18s8 6 10 18c3 14 11 12 12-2 2-18 10-22 10-40 0-21-22-23-32-14z',{f:.14}),P(STJ(88,28,11),{k:'tand'})]],
+ bagare:['#E8C26A','gnist',[P('M36 18h48c0 30-6 46-24 50-18-4-24-20-24-50zM60 68v22M42 98h36M48 90h24',{f:.18}),P('M36 26H20c0 18 8 26 20 28M84 26h16c0 18-8 26-20 28',{k:'sen'})]],
+ mask:['#F2C46A','upp',[P('M22 28c24 8 52 8 76 0 4 40-12 70-38 76-26-6-42-36-38-76z',{f:.14}),P('M36 50c5-7 14-7 18 0M66 50c4-7 13-7 18 0'),P('M40 68c10 20 30 20 40 0z',{f:.4,k:'tand'})]],
+ kors:['#E8C26A','stralar',[P(rot(8,a=>`M${pt(8,a)}L${pt(44,a)}`),{w:2.6}),P(rot(4,a=>`M${pt(36,a-.17)}L${pt(36,a+.17)}`)+C(60,60,8),{k:'sen'})]],
+ runa:['#E8C26A','stralar',[P(C(60,60,44))]]}})();
+const OGFOR=(()=>{const M={},s=(k,t)=>t.split(' ').forEach(a=>M[a]=k);
+ s('kallbad','kallbad');s('kyla','k_kalldusch k_vaxel k_skridsko');s('bastu','bastu');s('fasta','fasta k_manfasta k_arsfasta k_tidigmiddag k_sockerfri k_alkoholfri');
+ s('stad','styrka k_kettlebell o_tungt o_volym o_djup o_cirkel k_kalistenik k_handstaende');s('skidor','k_utfor k_langd');s('grodd','kost k_gront k_odla vana o_tva');
+ s('lotus','meditation stillhet k_metta k_kontemplation k_kroppsskanning k_retreat k_tystnad o_somdet lyssna k_yoga o_yin');s('bok','lasning kodex k_studera k_bokklar k_kurs k_helig_text k_utantill k_forelasning k_podd');
+ s('penna','skriva k_vision k_verk k_poesi k_anteckna o_friskriv o_langtan k_attlingar k_kansla kvallsfraga dromdagbok o_brev');s('andning','andning k_nasa k_hypoxi toning o_paus k_qigong k_taichi');
+ s('vag','promenad k_gang k_vattenpromenad k_ute');s('mane','skarmfritt k_sovit k_somn k_tupplur k_nidra dromavsikt k_klardrom');s('sol','ljus sol k_tidig aktivering k_mobilfri_morgon');s('solned','k_solnedgang sol_mote');
+ s('blixt','sprint k_intervall o_hopp k_hopprep k_parkour o_kast');s('puls','k_lopning o_troskel k_trappor k_lagsport k_racket k_terrang k_halsokoll k_dans o_puls');s('hjarta','relation k_kram k_forlat k_sjalvmedkansla k_familj k_hjalp ljusgava k_lek o_taemot k_slakt k_volontar');
+ s('svard','svarast k_modig k_avsluta o_beslut k_mal o_stasta');s('svardx','k_kampkonst k_boxning o_argument');s('hjul','k_cykel');s('berg','vandring k_klattring k_utsikt k_ruck');
+ s('bage','stretch langstretch k_rorlighet k_pilates o_pnf o_bensving o_cars k_massage');s('stenar','balans k_bal o_lina o_blunda k_bara borda o_lang');s('vagor','bad k_simning k_rodd k_paddla k_surf');
+ s('trad','jordning k_skog k_trad k_naturvordnad k_slaktforskning k_plocka');s('eld','k_lagereld k_ved k_blot');s('lyra','k_instrument k_sjunga k_sjungaensam k_musik k_komponera');s('trumma','k_trumma k_galder k_mantra sejd');
+ s('pensel','rita k_mala vackert k_hantverk k_sy k_lera k_foto k_film');s('samtal','k_sprak k_samtal k_ringvan k_terapi k_behjalp o_sarbar k_mentor k_nyvan k_saga k_larut o_forebild k_lyssnafullt k_benamn');
+ s('ringar','k_forening');s('bagare','k_middag');s('timglas','k_memento');s('gava','gava k_berom');s('brev','k_brev k_inkorg');s('hus','rena k_rensa');s('kittel','k_matlagning k_fermentera k_protein');s('ax','k_baka');s('kompass','k_planera k_orientering k_utangps k_leda o_varden');
+ s('ljus','k_djuparbete k_programmera k_matte o_huvud o_palats o_ideer k_dokumentar k_gravar k_tack');s('mynt','k_spara k_ekonomi');s('glans','laga k_torrborst k_lymf');s('tand','k_tandvard');s('skold','k_grans k_lofte ed k_skarmfri_dag');
+ s('vagskal','o_sant o_fakta o_omvard k_schack k_korsord');s('droppe','k_vatten k_tarar');s('oga','o_bred o_framtid');s('stjarnbild','k_stjarnor');s('mask','k_skratt');s('kors','k_bon k_helig');s('runa','runa runstudie');s('hjul','k_akrobatik o_rulla k_ridning');return M})();
+const OGKAT={'Träning':'stad','Kroppsvård':'droppe','Tanke':'ljus','Känsla':'hjarta','Gemenskap':'ringar','Skapande':'pensel','Ande':'lotus','Vilja och vardag':'skold'};
+function teckenFor(a){const c=(S.custom||{})[a];return OGFOR[a]||(c&&{kropp:'stad',sjal:'ljus',ande:'lotus'}[c.del])||OGKAT[(GDB[a]||{}).kat]||'glans'}
+function teckenSVG(a){const k=teckenFor(a),[c,fx,L]=OGTKN[k],r=(n,m)=>{const z=Math.sin(n*12.9898+m*78.233+1)*43758.5453;return z-Math.floor(z)},N={sno:14,yr:14,gnist:16,glod:12,upp:9,stjarnor:9,runor:7,noter:6,anga:5,ring:3,stralar:12}[fx]||0;
+ const del=Array.from({length:N},(_,i)=>{const v=360*i/N+r(i,3)*16,d=78+r(i,5)*52,x=(r(i,2)-.5)*130,dl=(r(i,7)*.35).toFixed(2);
+  return `<i style="--v:${v.toFixed(0)}deg;--d:${d.toFixed(0)}px;--x:${x.toFixed(0)}px;--y:${(-70-r(i,9)*60).toFixed(0)}px;--dl:${fx==='ring'?(i*.18).toFixed(2):dl}s;--s:${(3+r(i,4)*4).toFixed(1)}px">${fx==='runor'?'ᚠᚢᚨᚱᚲᛟᛞ'[i]:fx==='noter'?'♪♫'[i%2]:''}</i>`}).join('');
+ return {c,h:`<div class="tkn" style="--c:${c}"><span class="fx ${fx}" aria-hidden="true">${del}</span><svg viewBox="0 0 120 120" aria-hidden="true">${L.map((p,i)=>`<path class="${p.k||''}" pathLength="1" d="${p.d}" style="--i:${i};${p.c?`--c:${p.c};`:''}--f:${p.f||0};stroke-width:${p.w||2}"/>`).join('')}${k==='runa'?`<text x="60" y="80" text-anchor="middle" class="rune">${RUNES[new Date().getDay()][0]}</text>`:''}</svg></div>`}}
+// ---------- Scenerna: varje ögonblick ritas av grafikkortet, pixel för pixel ----------
+const OGLIB=`#version 300 es
+precision highp float;precision highp int;uniform vec2 R;uniform float U,T,D;uniform vec3 C,C2;uniform sampler2D M;out vec4 O;
+#define PI 3.14159265
+float h1(float n){return fract(sin(n*127.1)*43758.5453);}
+float h2(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
+float vn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*f*(f*(f*6.-15.)+10.);return mix(mix(h2(i),h2(i+vec2(1,0)),f.x),mix(h2(i+vec2(0,1)),h2(i+vec2(1,1)),f.x),f.y);}
+const mat2 m2=mat2(.8,.6,-.6,.8);
+float fbm(vec2 p){float a=.5,s=0.;for(int i=0;i<5;i++){s+=a*vn(p);p=m2*p*2.03+7.1;a*=.5;}return s;}
+float fbm3(vec2 p){float a=.55,s=0.;for(int i=0;i<3;i++){s+=a*vn(p);p=m2*p*2.03+7.1;a*=.5;}return s;}
+mat2 rot(float a){float c=cos(a),s=sin(a);return mat2(c,-s,s,c);}
+float ss(float a,float b,float x){return smoothstep(a,b,x);}
+float eo(float x){x=clamp(x,0.,1.);return 1.-pow(1.-x,3.);}
+vec3 eldf(float f){f=clamp(f,0.,1.5);return vec3(1.,.36,.07)*f*1.5+vec3(1.,.62,.2)*pow(f,2.6)*1.7+vec3(1.,.9,.7)*pow(f,6.)*1.2;}
+// låga med rot i origo och höjd 1
+float laga(vec2 p,float t,float s){float y=p.y;if(y<-.12||y>1.35||abs(p.x)>.8)return 0.;float n=fbm(vec2(p.x*2.1+s,y*1.5-t*2.3)),n2=fbm3(vec2(p.x*4.6+s,y*2.9-t*3.9));
+ p.x+=(n-.5)*.85*ss(.05,1.,y)+sin(t*4.+y*3.5+s)*.03*y;float w=.40*pow(clamp(y+.10,0.,1.),.45)*pow(clamp(1.06-y,0.,1.),.80);
+ float d=1.-abs(p.x)/max(w,.001);float f=ss(0.,.85,d)*(1.25-.45*y)-ss(.2,1.05,y)*n2*.8-(1.-ss(.0,.5,d))*n2*.5;return clamp(f,0.,1.3)*ss(-.10,.05,y);}
+float gnistor(vec2 p,float t,float n,vec2 o,float kraft,float g){float s=0.;for(float i=0.;i<n;i++){float a=h1(i+3.)*2.7+.22,v=kraft*(.35+h1(i+17.)),l=.45+.75*h1(i+31.),k=t/l;if(k<0.||k>1.)continue;vec2 vel=vec2(cos(a),sin(a)*1.1)*v;vec2 q=o+vel*t*(1.-.28*t)-vec2(0,g*t*t);vec2 dir=normalize(vel*(1.-.56*t)-vec2(0,2.*g*t));vec2 e=p-q;float x=dot(e,dir),y=dot(e,vec2(-dir.y,dir.x));s+=(1.-k)*(1.-k)*.000085/(y*y+.00003+x*x*(.012+.05*k));}return s;}
+vec4 ut(vec3 c,float a){float rr=length((gl_FragCoord.xy-.5*R)/U);float slut=ss(D,D-.30,T)*ss(0.,.07,T)*ss(1.04,.72,rr);c=1.-exp(-c*1.35);c=pow(c,vec3(.94));a=clamp(max(a,max(c.r,max(c.g,c.b))),0.,1.);return vec4(c*slut,a*slut);}
+vec4 utm(vec3 c){float rr=length((gl_FragCoord.xy-.5*R)/U);vec2 q=(gl_FragCoord.xy-.5*R)/U;float slut=ss(D,D-.30,T)*ss(0.,.10,T);float g=.80*(.90+.10*eo(T/.4));float sk=ss(g+.006,g-.006,rr);c*=1.-.55*pow(rr/g,5.);c+=vec3(.75,.88,1.)*.16*ss(.55,1.,rr/g)*max(dot(normalize(q),normalize(vec2(-.6,.8))),0.);c=1.-exp(-c*1.35);
+ float k=ss(.013,.004,abs(rr-g));vec3 gu=mix(vec3(.42,.29,.10),vec3(1.,.90,.62),pow(.5+.5*sin(atan(q.x,q.y)*2.+T*2.2-.6),2.));c=mix(c*sk,gu,k);float a=max(sk,k);float gl=exp(-max(rr-g,0.)*15.)*(1.-sk)*.22;c+=vec3(1.,.78,.42)*gl;a=max(a,gl);return vec4(c*slut,a*slut);}
+#define P vec2 p=(gl_FragCoord.xy-vec2(.5*R.x,.5*R.y))/U;
+`;
+const OGSCEN={
+// iskristall som växer, med en verklig låga i mitten
+kallbad:`
+float krist(vec2 p,float g){float r=length(p),a=atan(p.x,p.y);a=mod(a+PI/6.,PI/3.)-PI/6.;vec2 s=r*vec2(sin(a),cos(a));s.x=abs(s.x);
+ float d=s.x-(.026*(1.-r*.85)+.004);d=max(d,r-g);
+ for(float i=0.;i<6.;i++){float b=.27+.105*i;float L=(.30-.036*i)*ss(b,b+.22,g);if(i==1.||i==3.)L*=.55;vec2 q=s-vec2(0,b);vec2 e=vec2(.866,.5);float x=dot(q,e),y=abs(dot(q,vec2(-.5,.866)));float bw=.017*(1.-x/max(L,.01)*.75);d=min(d,max(y-bw,max(-x,x-L)));
+  for(float j=1.;j<3.;j++){vec2 w=q-e*L*(.34*j);float x2=dot(w,vec2(0,1)),y2=abs(w.x);d=min(d,max(y2-.008,max(-x2,x2-L*.3)));}}
+ float hx=max(s.y,dot(s,vec2(.866,.5)));d=min(d,abs(hx-.225)-.014*ss(.1,.3,g));d=min(d,abs(hx-.40)-.007*ss(.4,.6,g));return d;}
+void main(){P float g=eo(T/.75)*.93;vec2 c=rot(.10*T)*p;float e=.004;float d=krist(c,g);vec2 n=vec2(krist(c+vec2(e,0),g)-d,krist(c+vec2(0,e),g)-d)/e;
+ float in_=ss(.004,-.004,d),kant=ss(.018,.0,abs(d+.004));vec3 N=normalize(vec3(n*kant*1.6,1.));vec3 L=normalize(vec3(sin(T*2.6-1.6)*1.2,.7,.75));float sp=pow(max(dot(N,normalize(L+vec3(0,0,1))),0.),40.);
+ float tex=fbm(c*9.+3.),rr=length(p);float eldn=ss(.32,.8,T);
+ vec3 is=mix(vec3(.10,.34,.55),vec3(.62,.9,1.),tex*.75+.25*N.y+.12);vec3 col=vec3(0);
+ col+=vec3(.05,.17,.27)*exp(-rr*2.6)*.8*ss(0.,.4,T);
+ col+=in_*is*(.62+.5*tex)+kant*in_*vec3(.75,.95,1.)*.7+in_*sp*vec3(1.6);col+=vec3(.25,.65,.95)*.016/(abs(d)+.02)*.75*ss(1.3,.3,rr);
+ float f=laga((p+vec2(0,.20))/.62,T,1.7)*eldn;col*=1.-.75*ss(.05,.5,f);col+=eldf(f)*1.15;col+=vec3(1.,.42,.12)*exp(-rr*4.6)*.7*eldn*(.85+.3*vn(vec2(T*9.,1.)));col+=in_*vec3(1.,.5,.18)*exp(-rr*3.4)*1.3*eldn;
+ for(float i=0.;i<14.;i++){float z=.4+h1(i)*.8;vec2 q=vec2(h1(i+9.)*1.8-.9+sin(T*1.6+i)*.06,fract(h1(i+5.)-T*.22*z)*2.8-1.4);float dd=length(p-q);col+=vec3(.75,.93,1.)*ss(.017*z,.0,dd)*.75*z*(1.-eldn*exp(-length(q)*3.));}
+ float gl=pow(max(0.,1.-abs(fract(tex*3.+T*.9)-.5)*7.),3.)*in_;col+=gl*vec3(.7,.9,1.);O=ut(col,0.);}`,
+// en enda het sten, en droppe vatten, och ångan som stiger
+bastu:`
+float slinga(vec2 p,float s,float tt){float y=p.y+.02;if(y<0.)return 0.;float b=ss(0.,.8,y);float x=p.x-(vn(vec2(y*1.7-tt*.95,s))-.5)*1.25*b-(vn(vec2(y*4.2-tt*1.7,s+5.))-.5)*.34*b;float w=.020+.115*y;float v=x/w;float k=exp(-v*v);float veck=.5+.5*sin(v*2.4+(vn(vec2(y*3.-tt*1.4,s+9.))-.5)*9.);float tr=.45+.75*fbm3(vec2(x*5.+s,y*3.-tt*1.9));return k*(.35+.75*veck*veck)*tr*ss(0.,.12,y);}
+void main(){P vec3 col=vec3(0);vec2 c=vec2(0,-.36);float R0=.40;vec2 q=(p-c)/vec2(R0*1.16,R0*.86);float rr=length(q);float al=ss(1.015,.985,rr);float hit=.30,slag=exp(-max(T-hit,0.)*5.)*step(hit,T);float gl=ss(0.,.28,T);
+ if(rr<1.02){float z=sqrt(max(0.,1.-rr*rr));vec3 n=vec3(q,z);vec3 s3=n*1.9+vec3(3.1,1.7,0.);float e=.03;
+  vec2 st=vec2(atan(n.x,n.z)*1.05,asin(clamp(n.y,-1.,1.))*1.25);float h=fbm(st*3.2+4.),hx=fbm(st*3.2+4.+vec2(.09,0)),hy=fbm(st*3.2+4.+vec2(0,.09));float fin=fbm(st*15.);
+  vec3 N=normalize(n+vec3((h-hx)*2.6,(h-hy)*2.6,0.)+vec3((fin-.5)*.18));
+  float sp=abs(fbm(st*2.3+vec2(9.,2.))-.5);float spr=ss(.045,.0,sp)*ss(.30,.62,fbm(st*1.7+1.));float sp2=ss(.022,.0,abs(fbm(st*4.1+vec2(1.,8.))-.5))*.55;
+  vec3 b=vec3(.10,.088,.082)*(.55+.9*fin);vec3 v=b*(.10+1.5*max(dot(N,normalize(vec3(-.55,.75,.55))),0.));v+=vec3(.55,.68,.85)*pow(max(dot(N,normalize(vec3(-.4,.75,.75))),0.),26.)*.16;
+  float het=ss(.75,-.95,n.y)*.85+.25;v+=vec3(1.,.20,.03)*pow(het,2.)*(.20+.55*h)*gl;v+=eldf((spr*.95+sp2*.7)*het*(.85+.15*sin(T*8.))+slag*spr*.5)*gl*1.25;v+=vec3(1.,.36,.10)*pow(1.-z,3.)*het*.85*gl;col=v*al;}
+ col+=vec3(1.,.34,.08)*exp(-max(rr-1.,0.)*4.6)*(1.-al)*.62*gl*(.55+.45*ss(.6,-.8,q.y));
+ float k=(T-.04)/(hit-.04);vec2 tp=vec2(0,c.y+R0*.84);if(k>0.&&k<1.){vec2 d=p-vec2(0,mix(.86,tp.y,k*k));d.x*=1.+max(d.y,0.)*14.;float dr=length(d);col+=vec3(.55,.80,1.)*ss(.034,.024,dr)*.6+vec3(1.)*ss(.013,.004,length(d-vec2(-.010,.008)));}
+ if(T>hit){float tt=T-hit;for(float i=0.;i<9.;i++){float a=(i/8.-.5)*2.5,v=.55+.5*h1(i);vec2 g=tp+vec2(sin(a)*v*tt,cos(a)*v*tt-1.9*tt*tt);col+=vec3(.75,.88,1.)*ss(.013,.003,length(p-g))*ss(.42,.1,tt);}
+  float ho=eo(tt/.9)*1.45;vec2 a=p-tp;float y=a.y;float m=ss(ho,ho-.45,y)*ss(.02,.3,tt);float f=slinga(a,2.,T)+slinga(a+vec2(.13+.10*y,0),11.,T*1.08)*.75+slinga(a-vec2(.14+.10*y,0),23.,T*.94)*.75;f*=m*ss(1.35,.35,y);
+  vec3 an=mix(vec3(1.,.55,.28),vec3(.90,.94,1.),ss(.0,.42,y));col=mix(col,an*1.05,clamp(f*.62,0.,.85));col+=vec3(1.,.8,.6)*slag*exp(-length(a)*9.)*.9;}
+ O=ut(col,al);}`,
+// hammaren mot det glödande järnet
+stad:`
+float bx(vec3 p,vec3 b,float r){vec3 q=abs(p)-b+r;return length(max(q,0.))+min(max(q.x,max(q.y,q.z)),0.)-r;}
+float vk;vec3 hp(vec3 p){p-=vec3(1.18,.10,0);p.xy=rot(-vk)*p.xy;return p+vec3(1.18,.10,0)-vec3(0);}
+vec2 mn(vec2 a,vec2 b){return a.x<b.x?a:b;}
+vec2 karta(vec3 p){vec3 a=p-vec3(0,-.50,0);float w=a.y;float d=bx(a-vec3(.02,.09,0),vec3(.50,.095,.20),.03);vec3 hn=a-vec3(-.66,.11,0);float ko=max(length(vec2((hn.y-.0)*1.,hn.z))-(.085+.13*(hn.x+.26)),abs(hn.x)-.28);d=min(d,ko*.8);d=min(d,bx(a-vec3(.02,-.16,0),vec3(.20+.55*pow(abs(a.y+.14),1.5),.19,.14),.02)*.8);d=min(d,bx(a-vec3(.02,-.37,0),vec3(.40,.06,.21),.03));vec2 r=vec2(d,1.);
+ r=mn(r,vec2(bx(p-vec3(-.02,-.265,0),vec3(.34,.045,.075),.02),3.));
+ vec3 q=hp(p);r=mn(r,vec2(bx(q-vec3(-.02,-.02,0),vec3(.135,.20,.135),.035),2.));r=mn(r,vec2(bx(q-vec3(-.02,-.02,0),vec3(.15,.045,.15),.02),4.));float sk=max(length(vec2((q.y-.02)*1.,q.z*1.25))-.042-.012*sin(q.x*2.),abs(q.x-.60)-.62);r=mn(r,vec2(sk,5.));return r;}
+vec3 nr(vec3 p){vec2 e=vec2(.0015,0);float d=karta(p).x;return normalize(vec3(karta(p+e.xyy).x-d,karta(p+e.yxy).x-d,karta(p+e.yyx).x-d));}
+void main(){P float t=T;float sl=.30;vk=t<sl?mix(1.15,0.,pow(t/sl,2.6)):.17*sin(clamp((t-sl)/.5,0.,1.)*PI)*1.6*exp(-(t-sl)*1.5);float sk=t>sl?exp(-(t-sl)*13.)*.03*sin(t*95.):0.;p.y+=sk;
+ vec3 ro=vec3(.55,.42,2.9),ta=vec3(.02,-.18,0);vec3 f=normalize(ta-ro),ri=normalize(cross(f,vec3(0,1,0))),up=cross(ri,f);vec3 rd=normalize(f*2.55+ri*p.x+up*(p.y+.08));float s=0.,m=0.;vec3 q=ro;for(int i=0;i<72;i++){q=ro+rd*s;vec2 h=karta(q);if(h.x<.0012){m=h.y;break;}s+=h.x*.92;if(s>5.)break;}
+ float het=.75+.55*exp(-max(t-sl,0.)*5.)*step(sl,t);float bl=step(sl,t)*exp(-(t-sl)*8.);vec3 col=vec3(0);float al=0.;
+ if(m>0.){al=1.;vec3 n=nr(q),l1=normalize(vec3(-.6,.9,.6)),v=-rd;vec3 lp=vec3(-.02,-.22,.12);vec3 ld=lp-q;float di=length(ld);ld/=di;float el=(max(dot(n,ld),0.)*.8+.12)/(di*di*5.+.35)*(het+bl*3.);float fr=pow(1.-max(dot(n,v),0.),4.);float br=fbm3(q.xy*vec2(60.,7.)+q.z*20.);
+  vec3 h=normalize(l1+v);vec3 rf=reflect(rd,n);float env=ss(.15,.9,rf.y)*.5+.35*ss(.5,.62,rf.y)*ss(.86,.7,rf.y)+.06;
+  if(m==3.){float k=exp(-pow((q.x+.02)*2.7,2.));col=eldf(.52+.72*k*het)*1.25+bl*vec3(1.,.8,.4);}
+  else{vec3 b=m==1.?vec3(.17,.18,.20):m==2.?vec3(.34,.36,.39):m==4.?vec3(.62,.42,.16):vec3(.17,.085,.04);float gls=m==5.?.12:1.;col=b*(max(dot(n,l1),0.)*.75+.07)+b*env*gls*1.7*(.75+.5*br)+pow(max(dot(n,h),0.),m==5.?14.:60.)*gls*.7+fr*vec3(.18,.24,.32)*.6;col+=vec3(1.,.42,.10)*el*(m==5.?.35:.8)*(.5+b*2.2);}}
+ col+=vec3(1.,.40,.10)*exp(-length((p-vec2(-.02,-.10))*vec2(1.,1.7))*3.3)*.55*het*(1.-al*.55);col+=vec3(1.,.75,.4)*bl*exp(-length(p-vec2(-.02,-.03))*3.4)*1.6;
+ if(t>sl){float g=gnistor(p,t-sl,46.,vec2(-.02,-.05),1.75,1.35);col+=vec3(1.,.55,.18)*g*1.7+vec3(1.,.9,.6)*g*g*.55;}O=ut(col,al);}`,
+// förmörkelsen: tomheten i mitten, elden runt om
+fasta:`
+void main(){P float r=length(p),a=atan(p.x,p.y),k=eo(T/.7);float R0=.50;float varv=ss(0.,.35,k*1.5-.5*(1.+cos(a-2.35))-.0);
+ vec2 u=vec2(cos(a),sin(a));float n=fbm(u*2.3+vec2(r*2.4-T*1.15,T*.2)),n2=fbm(u*6.5+vec2(r*5.-T*2.3,3.));float ut_=max(r-R0,0.);
+ float ko=exp(-ut_*(5.6-3.4*n))*ss(.18,.85,n*.8+n2*.55);ko*=step(R0-.004,r);float str=pow(fbm(u*4.2+T*.12),2.8)*exp(-ut_*2.5)*2.2*step(R0,r);
+ vec3 col=vec3(0);vec3 gul=mix(vec3(1.,.46,.13),vec3(1.,.86,.56),exp(-ut_*7.));col+=gul*ko*1.55+vec3(.60,.38,1.)*str*.85+vec3(.30,.18,.62)*exp(-ut_*2.2)*.34*step(R0,r);
+ col+=vec3(1.,.90,.70)*(.0065/(abs(r-R0)+.005))*.95;float al=ss(R0+.004,R0-.004,r);col*=1.-al*.97;col*=varv;
+ float dv=ss(.62,.80,T);vec2 di=vec2(sin(2.35),cos(2.35))*R0;float gd=length(p-di);col+=vec3(1.,.95,.82)*dv*(.012/(gd*gd+.003)+.010/(abs((p-di).y)*7.+.03)*exp(-abs((p-di).x)*4.)*.6)*exp(-max(T-.8,0.)*.9);
+ float in_=laga((p+vec2(0,.17))/.42,T,4.)*ss(.5,.95,T);col+=eldf(in_*.85)*.8;
+ for(float i=0.;i<22.;i++){float l=.7+h1(i)*.6,q=clamp((T-.2-h1(i+2.)*.5)/l,0.,1.);float b=h1(i+8.)*6.283+q*.6;vec2 g=vec2(sin(b),cos(b))*(R0+q*(.25+.4*h1(i+1.)));col+=vec3(1.,.62,.28)*ss(.011,0.,length(p-g))*(1.-q)*step(.001,q)*1.5;}
+ O=ut(col,al*.98);}`,
+// fjället i gryningen och åket ner
+skidor:`
+float rdg(vec2 p){float a=.55,s=0.,w=1.;for(int i=0;i<6;i++){float n=1.-abs(vn(p)*2.-1.);n*=n;s+=a*n*w;w=clamp(n*1.6,0.,1.);p=m2*p*2.07+3.7;a*=.5;}return s;}
+float ry(float x,float s){return rdg(vec2(x*1.3+s,s*3.))*.55+.10;}
+float hj(vec2 q){float x=abs(q.x-.05);return .66-x*1.25+.30*x*x-.02+.26*(rdg(vec2(q.x*2.6+1.,4.))-.45)*ss(.02,.35,x)+.03*(fbm(vec2(q.x*22.,1.))-.5);}
+float bana(float y){float k=(.5-y);return sin(k*7.6)*(.05+.23*k)+.02;}
+void main(){P vec3 col=vec3(0);float in_=ss(0.,.35,T);p.y-=.04;p*=1.12;float h0=1.;
+ vec3 him=mix(vec3(.92,.50,.28),vec3(.10,.18,.36),ss(-.35,.75,p.y+.12*fbm(p*2.)));him+=vec3(1.,.72,.42)*exp(-length(p-vec2(.42,.12))*3.1)*.9;col=him*h0*.62;
+ float b1=ry(p.x*1.1,2.)*.8-.52;float m1=ss(.012,-.012,p.y-b1);col=mix(col,vec3(.24,.27,.42)*.75*h0,m1*.85);
+ float t=hj(p);float m=ss(.006,-.006,p.y-t);float dj=t-p.y;vec2 q=vec2((p.x-.05)*(2.1-.7*dj),p.y*1.05+abs(p.x-.05)*1.1);float rg=rdg(q*1.25+2.),rg2=rdg(q*1.25+2.+vec2(.05,.028));
+ float lj=clamp(.46+(rg2-rg)*3.4+ss(-.10,.16,p.x-.05+.10*(rg-.5))*.55-.2,0.,1.25);vec3 sno=mix(vec3(.16,.24,.44),vec3(1.05,.90,.80),lj);float kl=ss(.72,.95,rg+.25*abs(p.x-.03)+.25*fbm(p*8.)-.1);sno=mix(sno,mix(vec3(.05,.07,.12),vec3(.34,.25,.24),lj),kl*.85*ss(.02,.2,dj));col=mix(col,sno*h0*1.02,m);
+ col+=vec3(1.,.8,.6)*exp(-abs(p.y-t)*70.)*.3*h0*step(.0,p.x+.2);
+ float ys=.50-eo((T-.18)/1.05)*1.28;float ba=bana(p.y);float dx=p.x-ba;float drag=ss(ys-.015,ys+.015,p.y)*m*ss(.53,.46,p.y);float br=.010+.018*(.5-p.y);
+ float sp=ss(br,br*.3,abs(abs(dx)-br*.9))*drag;col=mix(col,vec3(.42,.56,.82)*h0,sp*.75);col+=vec3(1.,.80,.50)*(.0042/(abs(dx)+.010))*drag*exp(-(p.y-ys)*1.7);
+ vec2 ak=vec2(bana(ys),ys);float rk=sign(cos((.5-ys)*7.6));vec2 e=p-ak;if(T>.18&&T<1.35){float moln=0.;for(float i=0.;i<30.;i++){float ag=h1(i)*.42;float y0=ys+ag*1.05;if(y0>.5)continue;vec2 o=vec2(bana(y0),y0);float ri=sign(cos((.5-y0)*7.6));vec2 g=o+vec2(ri*ag*(.35+h1(i+4.)*.9),ag*(.35+h1(i+6.)*.9)-ag*ag*1.0);float s=.026+ag*.24;moln+=exp(-dot(p-g,p-g)/(s*s))*(1.-ag/.42)*.55;}col=mix(col,vec3(1.,.93,.88),clamp(moln*(.65+.7*fbm(p*9.-T*2.)),0.,.92));col=mix(col,vec3(.03,.04,.07),ss(.026,.017,length(rot(rk*.45)*e*vec2(1.7,.72)-vec2(0,.014))));}
+ for(float i=0.;i<34.;i++){float z=.35+h1(i)*1.2;vec2 g=vec2(fract(h1(i+3.)+T*.32*z)*2.6-1.3,fract(h1(i+7.)-T*.20*z)*2.4-1.2);col+=vec3(1.,.96,.92)*ss(.013*z,0.,length(p-g))*.6*h0;}
+ O=utm(col*1.15);}`,
+// grodden slår ut i motljus
+grodd:`
+vec4 blad(vec2 p,vec2 o,float v,float L,float k){p=rot(v)*(p-o);p/=max(L*k,.001);p.y-=.0;float x=p.y;float w=.34*pow(clamp(x,0.,1.),.62)*pow(clamp(1.-x,0.,1.),.72)*1.35;p.x+=.10*sin(x*3.);float d=abs(p.x)-w;float m=ss(.02,-.015,d*L)*step(0.,x)*step(x,1.);
+ float nerv=ss(.022,.004,abs(p.x)*(1.+x));float si=abs(fract((x-abs(p.x)*.95)*7.5)-.5);float n2=ss(.10,.0,si)*ss(.0,.03,abs(p.x))*.6;float ry=fbm(p*vec2(9.,7.));
+ float buk=1.-pow(abs(p.x)/max(w,.01),2.);vec3 c=mix(vec3(.10,.34,.06),vec3(.62,.92,.22),clamp(.30+.5*ry+.32*x+.25*step(0.,p.x),0.,1.));c*=.55+.65*buk;c+=vec3(.85,1.,.45)*(nerv*.55+n2*.28);c+=vec3(1.,.95,.55)*ss(.05,.0,abs(d)*L)*.35;return vec4(c,m);}
+float stj(vec2 p,float g,out float sx){sx=.05*sin((p.y+.62)*3.6)+.02;return abs(p.x-sx)-(.026-.010*(p.y+.62))+step(g,p.y)*9.;}
+void main(){P vec3 col=vec3(0);float g=-.62+eo(T/.6)*.74,r=length(p-vec2(.05,.12));float sol=ss(0.,.6,T);col+=vec3(1.,.86,.42)*exp(-r*3.)*.55*sol;
+ float a=atan(p.x-.05,p.y-.12);col+=vec3(1.,.90,.5)*pow(fbm(vec2(a*3.4,T*.4)),2.4)*exp(-r*2.4)*.6*sol;
+ float jh=-.62+.05*fbm(vec2(p.x*7.,2.))-.16*p.x*p.x;float jm=ss(.008,-.008,p.y-jh)*ss(.95,.45,abs(p.x))*ss(-.98,-.72,p.y);vec3 jo=mix(vec3(.06,.032,.018),vec3(.24,.13,.07),fbm(p*17.))+vec3(.55,.40,.15)*ss(.035,0.,abs(p.y-jh))*.6;float al=0.;
+ float sx;float d=stj(p,g,sx);float m=ss(.006,-.006,d)*step(-.66,p.y);vec3 sc=mix(vec3(.16,.42,.09),vec3(.72,.95,.34),ss(-.03,.03,p.x-sx));col=mix(col,sc,m);al=max(al,m);
+ float k1=eo((T-.32)/.62),k2=eo((T-.42)/.62),k3=eo((T-.55)/.6);float vj=.03*sin(T*3.);
+ vec4 b=blad(p,vec2(.02,-.22),.98-.25*(1.-k2)+vj,.60,k2);col=mix(col,b.rgb,b.a);al=max(al,b.a);b=blad(p,vec2(.072,-.03),-.88+.25*(1.-k1)+vj,.76,k1);col=mix(col,b.rgb,b.a);al=max(al,b.a);b=blad(p,vec2(.055,.10),.16+vj*1.6,.42,k3);col=mix(col,b.rgb*1.15,b.a);al=max(al,b.a);
+ col=mix(col,jo,jm);al=max(al,jm);
+ for(float i=0.;i<20.;i++){float l=1.2+h1(i),q=fract(T/l+h1(i+5.));vec2 c=vec2((h1(i+2.)-.5)*1.7+.10*sin(q*5.+i),-.55+q*1.55);float s=.007+.010*h1(i+9.);col+=vec3(1.,.92,.55)*(ss(s,0.,length(p-c))+.25*ss(s*4.,0.,length(p-c)))*sin(q*PI)*.95;}
+ O=ut(col*1.1,al);}`,
+// stilla vatten, en droppe, ringarna
+lotus:`
+void main(){P float hz=-.06;p*=1.02;vec3 col=vec3(0);vec2 lj=vec2(0,.30);float in_=ss(0.,.4,T);float vg=ss(-1.02,-.35,p.y)*ss(1.5,.75,p.y);
+ vec3 h=mix(vec3(.33,.20,.52),vec3(.03,.04,.12),ss(0.,1.,p.y))+vec3(.95,.55,.62)*exp(-abs(p.y-hz)*5.5)*.30;float dl=length(p-lj);float mt=fbm(p*5.+2.);
+ float ma=ss(.215,.205,dl);h+=vec3(.95,.85,1.)*exp(-dl*3.2)*.55;h=mix(h,vec3(1.,.95,.90)*(1.5+1.1*(mt-.5))*(1.25-.5*pow(dl/.21,3.)),ma);h+=vec3(.95,.8,1.)*exp(-max(dl-.2,0.)*7.)*.55*(1.-ma);h+=vec3(.75,.6,1.)*pow(fbm(p*vec2(1.6,4.)+vec2(T*.12,0)),3.)*.75;
+ for(float i=0.;i<26.;i++){vec2 s=vec2(h1(i)*2.-1.,.14+h1(i+4.)*.95);h+=vec3(1.)*ss(.007,0.,length(p-s))*(.55+.45*sin(T*5.+i*2.))*step(.25,length(s-lj));}
+ if(p.y>hz)col=h;else{float z=.30/(hz-p.y+.012);vec2 w=vec2(p.x*z,z);vec2 c0=vec2(0,.30/.40);float r=length((w-c0)*vec2(1.,1.));float tt=T-.34;float am=0.;vec2 gr=vec2(0);if(tt>0.){float f=tt*1.55;for(float i=0.;i<4.;i++){float ra=f-i*.17;if(ra<0.)continue;float q=(r-ra)/.055;float e=exp(-q*q)*exp(-ra*.75);am+=e;gr+=normalize(w-c0+1e-4)*(-2.*q)*e*.5;}}
+  vec2 nn=gr*.17+vec2(fbm3(w*vec2(3.,6.)+T*.5)-.5,fbm3(w*vec2(3.,6.)+9.-T*.4)-.5)*.055/(.5+z*.25);vec2 m=vec2(p.x+nn.x*.75,2.*hz-p.y+nn.y*1.5);float d2=length((m-lj)*vec2(1.,.92));vec3 rf=mix(vec3(.33,.20,.52),vec3(.03,.04,.12),ss(0.,1.,m.y))+vec3(.95,.55,.62)*exp(-abs(m.y-hz)*5.)*.24;rf+=vec3(.95,.85,1.)*exp(-d2*3.2)*.5+vec3(1.,.93,.90)*ss(.25,.16,d2)*1.35;
+  col=rf*.80+vec3(.85,.78,1.)*max(gr.y,0.)*.30+am*vec3(.55,.48,.85)*.18;}
+ float k=T/.34;if(k<1.){vec2 d=p-vec2(0,mix(.92,-.36,k*k));d.y*=.5;col+=vec3(.9,.9,1.)*ss(.018,.004,length(d));}else{vec2 d=p-vec2(0,-.36);float q=T-.34;float st=.30*sin(clamp(q/.42,0.,1.)*PI);col+=vec3(.85,.85,1.)*ss(.014,.003,abs(d.x))*step(0.,d.y)*ss(st,st-.05,d.y)*step(q,.42)*.8;}
+ O=utm(col*1.2);}`,
+// andetaget: ett moln av ljus som vidgas och drar ihop sig
+andning:`
+void main(){P float an=T<.75?eo(T/.75):1.-.42*ss(.75,D,T);float R0=.16+.56*an;float r=length(p),a=atan(p.y,p.x);vec3 col=vec3(0);vec2 q=p/R0;
+ float z=sqrt(max(0.,1.-dot(q,q)));vec2 s=q/(1.+z*.9);s=rot(T*.55+r*1.1)*s;vec2 w=vec2(fbm(s*2.6+T*.25),fbm(s*2.6+vec2(4.1,-T*.3)));float n=fbm(s*3.1+w*2.4),n2=fbm(s*6.+w*3.);
+ float kl=ss(1.,.93,length(q));vec3 c=mix(vec3(.02,.16,.28),vec3(.22,.74,.86),ss(.28,.72,n));c=mix(c,vec3(.95,.98,1.),pow(ss(.45,.90,n2*.6+n*.5),2.));c+=vec3(.95,.62,.86)*pow(w.x,3.)*1.3;c*=.42+1.05*pow(n,1.3)+.5*z*z;float fr=pow(1.-z,2.6);c+=vec3(.55,.92,1.)*fr*.9;col+=c*kl;
+ col+=vec3(.25,.72,.9)*exp(-max(length(q)-1.,0.)*3.4)*(1.-kl)*.55;col+=vec3(.8,.98,1.)*.004/(abs(r-R0)+.006)*.5;
+ for(float i=0.;i<3.;i++){float ra=R0*(1.16+.17*i)+.012*sin(a*(3.+i)+T*3.+i*2.);col+=vec3(.5,.88,1.)*(.0022/(abs(r-ra)+.004))*(.5-.13*i)*an;}
+ for(float i=0.;i<44.;i++){float b=h1(i)*6.283+T*(.3+.5*h1(i+2.));float ra=R0*(1.05+.75*h1(i+7.));vec2 g=vec2(cos(b),sin(b))*ra;col+=vec3(.8,.96,1.)*ss(.004+.007*h1(i+5.),0.,length(p-g))*.9*an;}
+ O=ut(col*1.12,kl*.9);}`,
+// lägerelden
+eld:`
+float ved(vec2 p,vec2 a,vec2 b,float w,out float l){vec2 d=b-a;l=clamp(dot(p-a,d)/dot(d,d),0.,1.);return length(p-a-d*l)-w;}
+void main(){P vec3 col=vec3(0);float t0=ss(0.,.5,T),al=0.,l;p.y+=.12;float fl=.85+.3*vn(vec2(T*8.,2.));
+ float mk=ss(-.42,-.56,p.y)*ss(1.15,.2,length((p-vec2(0,-.6))*vec2(.9,2.4)));col+=vec3(.36,.15,.05)*(.4+.9*fbm(p*vec2(9.,20.)))*mk*fl*t0;
+ float f=laga((p+vec2(0,.52))/1.25,T,2.)*1.0;f=max(f,laga((p+vec2(.17,.52))/.86,T*1.1,9.)*.92);f=max(f,laga((p+vec2(-.18,.52))/.80,T*1.06,14.)*.92);f=max(f,laga((p+vec2(.31,.50))/.46,T*1.2,21.)*.8);f=max(f,laga((p+vec2(-.33,.50))/.50,T*1.15,27.)*.8);
+ col+=eldf(f*t0*1.02)*1.1;al=max(al,f*t0);col+=vec3(1.,.38,.10)*exp(-length((p-vec2(0,-.15))*vec2(1.2,.85))*2.3)*.75*fl*t0;
+ for(float i=0.;i<4.;i++){float sg=mod(i,2.)*2.-1.;vec2 a=vec2(-.50*sg,-.60-.03*i),b=vec2(.34*sg,-.40-.05*i);float d=ved(p,a,b,.052,l);float m=ss(.006,-.006,d);float bk=fbm(vec2(l*26.,d*60.+i*7.));vec3 v=vec3(.11,.055,.028)*(.5+bk)+vec3(1.,.42,.12)*ss(-.055,.0,d)*.30*fl*ss(-.7,-.3,p.y);v+=eldf(ss(.45,.8,fbm(vec2(l*14.,d*36.+i))+.25*(1.-abs(l*2.-1.)))*.85)*t0;col=mix(col,v,m);al=max(al,m);}
+ for(float i=0.;i<34.;i++){float L=.6+h1(i)*.8,k=fract(T/L+h1(i+5.));vec2 g=vec2((h1(i+2.)-.5)*.55+sin(k*7.+i)*.11*k,-.3+k*(1.1+.5*h1(i+8.)));float d=length(p-g);col+=vec3(1.,.58,.2)*(ss(.008+.005*h1(i+1.),0.,d)*1.6+.2*ss(.04,0.,d))*(1.-k)*t0;}
+ O=ut(col,al);}`,
+// solen över havet
+sol:`
+void main(){P vec3 col;float k=eo(T/1.05),hz=-.18;vec2 s=vec2(0,mix(-.42,.20,k));float d=length(p-s);float up=ss(0.,.7,T);float vg=ss(-1.02,-.45,p.y)*ss(1.6,.85,p.y);float a=atan(p.x-s.x,p.y-s.y);
+ vec3 h=mix(vec3(1.,.50,.18),vec3(.10,.20,.42),ss(hz,1.05,p.y+.12*fbm(p*vec2(1.5,3.))))*(.28+.6*k);h+=vec3(1.,.70,.30)*exp(-d*2.4)*1.1*up;
+ float mo=fbm(vec2(p.x*1.6+T*.10,p.y*6.)+fbm(p*vec2(2.,5.))*1.1);float mm=ss(.50,.80,mo)*ss(hz+.05,.4,p.y);h=mix(h,mix(vec3(.45,.22,.30),vec3(1.,.80,.52),exp(-d*1.6)),mm*.75);
+ h+=vec3(1.,.80,.42)*pow(fbm(vec2(a*3.2,T*.28)),2.6)*exp(-d*1.05)*1.5*up;float sk=ss(.222,.208,d);h=mix(h,vec3(1.,.93,.70)*3.,sk);h+=vec3(1.,.76,.36)*exp(-max(d-.2,0.)*8.)*1.1;
+ if(p.y>hz)col=h;else{float dj=hz-p.y,z=.25/(dj+.02);float v=fbm(vec2(p.x*z*2.6,z*3.4+T*.9)),v2=fbm3(vec2(p.x*z*6.,z*9.-T*1.6));float sv=abs(p.x-s.x+(v-.5)*.30*(.4+dj))/(.10+dj*.42);col=mix(vec3(.55,.26,.14),vec3(.03,.07,.15),ss(0.,.6,dj))*(.35+.6*k)*(.7+.6*v);col+=vec3(1.,.72,.34)*exp(-sv*sv*1.6)*ss(.40,.66,v2*.6+v*.45)*2.1*k+vec3(1.,.55,.22)*exp(-sv*1.7)*.32*k;}
+ col+=vec3(1.,.7,.4)*exp(-abs(p.y-hz)*42.)*.45*k*exp(-abs(p.x)*1.4);
+ for(float i=0.;i<4.;i++){vec2 g=vec2(-.62+.27*i+T*.13,.52+.10*sin(i*2.3)+T*.03);vec2 e=(p-g)/(.055+.012*h1(i));float w=abs(e.x);float y=e.y-(.55*sin(T*11.+i*1.7)*.5+.25)*w+.22*w*w;col=mix(col,vec3(.05,.04,.07),ss(.13,.05,abs(y))*ss(1.05,.95,w)*.9);}
+ O=utm(col);}`,
+// allmän: symbolen gjuten i ljus, med sitt element omkring sig
+emblem:`uniform float E;
+vec4 tx(vec2 u,float l){return textureLod(M,u,l);}
+vec4 mj(vec2 u,float l){float e=exp2(l)/512.*.75;vec4 s=vec4(0);for(int i=0;i<8;i++){float a=float(i)*.7854;s+=textureLod(M,clamp(u+vec2(cos(a),sin(a))*e*(1.+.6*float(i&1)),0.,1.),l);}return s*.125;}
+void main(){P vec2 u=vec2(p.x,-p.y)/1.56+.5;float in_u=step(0.,min(u.x,u.y))*step(max(u.x,u.y),1.);float r=length(p),a=atan(p.x,p.y);
+ float n=fbm(p*3.4+7.);float fr=eo(T/.80)*1.75-.12;float ut_=r*.92+n*.62;float vis=ss(fr,fr-.10,ut_);float kant=exp(-pow((ut_-fr+.05)*15.,2.))*ss(1.,.72,T);
+ vec4 m=tx(u,0.)*in_u;float e=2.2/512.;float hL=tx(u-vec2(e,0),1.6).a,hR=tx(u+vec2(e,0),1.6).a,hU=tx(u-vec2(0,e),1.6).a,hD=tx(u+vec2(0,e),1.6).a;vec3 N=normalize(vec3(hL-hR,hD-hU,.42));N.y=-N.y;
+ vec3 b=m.a>.001?m.rgb/m.a:vec3(0);float hel=ss(.55,.95,m.a);float sv=T*2.3-1.5;vec3 L=normalize(vec3(sin(sv)*1.2,.75,.7));float di=max(dot(N,L),0.);vec3 H=normalize(L+vec3(0,0,1));float sp=pow(max(dot(N,H),0.),46.);vec3 rf=reflect(vec3(0,0,-1),N);float env=.30+.75*ss(-.1,.75,rf.y+.25*fbm3(p*3.+T*.4))+.4*ss(.2,.9,-rf.y)*.4;float borst=.90+.2*fbm3(p*vec2(70.,9.));
+ vec3 mb=b*mix(vec3(1.),b,.55);vec3 met=mb*(pow(env,1.5)*borst*1.25+di*di*.55)+mix(b,vec3(1.),.7)*sp*2.2;float glas=m.a*(1.-hel);vec3 gl=b*(.10+.85*pow(fbm(p*2.6+vec2(0,-T*.9)),2.)+.28*ss(.6,-.5,p.y));
+ vec3 col=vec3(0);float vit=eo(T/.5);
+ float at;if(E<.5){vec2 q=vec2(p.x*1.7,p.y*1.15-T*1.25);float f=fbm(q*1.8+fbm(q*2.4)*1.1);at=ss(.42,.95,f+.34-.42*abs(r-.55)-.24*p.y)*ss(1.25,.35,r);col+=eldf(at*.62)*.52*vit;}
+ else if(E<1.5){vec2 q=p*2.4;float w=0.;for(float i=0.;i<4.;i++){q+=.55*vec2(sin(q.y*1.5+T*1.5+i),cos(q.x*1.4-T*1.2+i*2.));w+=1./abs(sin(q.x+q.y*.5)*11.+.02);}col+=vec3(.12,.55,.80)*min(w*.16,1.6)*ss(1.15,.15,r)*.55*vit;}
+ else if(E<2.5){vec2 q=vec2(p.x*1.1-T*.65,p.y*2.1);float f=fbm(q+fbm(q*1.6+T*.3)*1.4);col+=mix(vec3(.20,.42,.52),vec3(.85,.9,.85),f)*pow(f,2.6)*2.1*ss(1.2,.2,r)*vit*.8;}
+ else if(E<3.5){float st=pow(fbm(vec2(a*2.6+.3,T*.35)),2.6);col+=vec3(.95,.70,.30)*st*exp(-r*1.35)*1.5*vit+vec3(.35,.45,.14)*exp(-r*2.)*.45*vit;}
+ else{float f=0.;for(float i=0.;i<3.;i++){float y=p.y+.26*sin(p.x*2.+T*1.1+i*1.8)+.2*(fbm(vec2(p.x*1.8+i*4.,T*.45))-.5)*2.-.28*(i-1.);f+=exp(-abs(y)*8.)*(.5+.5*fbm3(vec2(p.x*10.,T+i)));}col+=mix(vec3(.36,.18,.85),vec3(.15,.75,.62),.5+.5*sin(p.x*2.+T))*f*ss(1.2,.2,r)*.75*vit;}
+ col*=.55*(1.-.62*ss(.0,.8,tx(u,4.6).a*in_u));
+ vec4 g1=mj(u,2.6),g2=mj(u,4.6);float ok=ss(-.12,.12,min(min(u.x,1.-u.x),min(u.y,1.-u.y)));col+=(g1.rgb*.30+g2.rgb*.62)*vis*ok*(.85+.5*exp(-pow((T-.75)*5.,2.)));
+ float gm=ss(.02,.12,m.a)*(1.-hel);col=mix(col,gl*1.25,gm*vis*.88);col=mix(col,met,hel*vis);col+=(m.a*3.2+g1.a*1.2)*kant*mix(C,vec3(1.,.95,.8),.5);
+ for(float i=0.;i<30.;i++){float l=.75+h1(i)*.75,q=clamp((T-.08-h1(i+2.)*.65)/l,0.,1.);float b1=h1(i+8.)*6.283;vec2 g=vec2(sin(b1),cos(b1))*(.30+.55*h1(i+3.))+vec2(.10*sin(q*5.+i),q*(.45+.35*h1(i+6.)));float d=length(p-g),s=.004+.008*h1(i+4.);col+=mix(C,vec3(1.),.4)*(ss(s,0.,d)+.22*ss(s*4.5,0.,d))*sin(q*PI)*1.1;}
+ float svep=exp(-pow((p.x+p.y*.45-mix(-1.5,1.6,ss(.55,1.2,T)))*7.,2.));col+=svep*hel*vis*vec3(1.,.97,.88)*.75;O=ut(col,m.a*vis*.9);}`};
+const OGPX=280;
+const OGEL={eld:0,vatten:1,luft:2,jord:3,eter:4};
+let OGL=null;
+function ogGL(){if(OGL!==null)return OGL;OGL=false;try{const c=document.createElement('canvas'),g=c.getContext('webgl2',{alpha:true,premultipliedAlpha:true,antialias:false,powerPreference:'high-performance'});if(!g)return OGL;
+ const v=g.createShader(g.VERTEX_SHADER);g.shaderSource(v,'#version 300 es\nvoid main(){vec2 p=vec2((gl_VertexID<<1)&2,gl_VertexID&2);gl_Position=vec4(p*2.-1.,0,1);}');g.compileShader(v);g.bindVertexArray(g.createVertexArray());
+ c.addEventListener('webglcontextlost',e=>{e.preventDefault();OGL=null});OGL={c,g,v,pr:{},q:1}}catch(e){}return OGL}
+function ogProg(k){const X=ogGL();if(!X)return null;if(k in X.pr)return X.pr[k];const g=X.g,f=g.createShader(g.FRAGMENT_SHADER);g.shaderSource(f,OGLIB+OGSCEN[k]);g.compileShader(f);const p=g.createProgram();g.attachShader(p,X.v);g.attachShader(p,f);g.linkProgram(p);
+ if(!g.getProgramParameter(p,g.LINK_STATUS)){if(window.OGDEB)console.log('SHADER',k,g.getShaderInfoLog(f));return X.pr[k]=null}const u={};['R','U','T','D','C','C2','M','E'].forEach(n=>u[n]=g.getUniformLocation(p,n));return X.pr[k]={p,u}}
+function ogTex(k){const X=OGL,g=X.g,[c0,,L]=OGTKN[k],N=512,c=document.createElement('canvas');c.width=c.height=N;const x=c.getContext('2d');x.setTransform(N/132,0,0,N/132,N/22,N/22);x.lineCap=x.lineJoin='round';
+ L.forEach(p=>{const P2=new Path2D(p.d);x.fillStyle=x.strokeStyle=p.c||c0;if(p.f){x.globalAlpha=Math.min(.42,p.f*.6+.14);if(p.f>=.6)x.globalAlpha=1;x.fill(P2);x.globalAlpha=1}x.lineWidth=(p.w||2)*1.45;x.stroke(P2)});
+ if(k==='runa'){x.fillStyle=c0;x.font='64px serif';x.textAlign='center';x.fillText(RUNES[new Date().getDay()][0],60,83)}
+ if(!X.tx)X.tx=g.createTexture();g.bindTexture(g.TEXTURE_2D,X.tx);g.pixelStorei(g.UNPACK_PREMULTIPLY_ALPHA_WEBGL,true);g.texImage2D(g.TEXTURE_2D,0,g.RGBA,g.RGBA,g.UNSIGNED_BYTE,c);g.generateMipmap(g.TEXTURE_2D);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_MIN_FILTER,g.LINEAR_MIPMAP_LINEAR);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_WRAP_S,g.CLAMP_TO_EDGE);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE)}
+const ogScen=a=>{const k=teckenFor(a);return k==='solned'?'sol':OGSCEN[k]?k:'emblem'};
+function ogRita(a,t,D){const X=OGL,g=X.g,k=teckenFor(a),Q=X.pr[ogScen(a)],hx=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16)/255);g.viewport(0,0,X.c.width,X.c.height);g.clearColor(0,0,0,0);g.clear(g.COLOR_BUFFER_BIT);g.useProgram(Q.p);const u=Q.u;g.uniform2f(u.R,X.c.width,X.c.height);g.uniform1f(u.U,X.c.width*.5);g.uniform1f(u.T,t);g.uniform1f(u.D,D);g.uniform3f(u.C,...hx(OGTKN[k][0]));if(u.E)g.uniform1f(u.E,OGEL[loftEl(a)]??4);g.drawArrays(g.TRIANGLES,0,3)}
+// sant om grafikkortet tog det, annars ritas den enkla symbolen
+function ogStart(a,el,D){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return false;const X=ogGL();if(!X||!ogProg(ogScen(a)))return false;try{if(ogScen(a)==='emblem')ogTex(teckenFor(a));
+ const s=Math.min(devicePixelRatio||1,2.5)*X.q;X.c.width=X.c.height=Math.round(OGPX*s);X.c.className='ogduk';el.prepend(X.c);const id=X.id=(X.id||0)+1;let t0=0,n=0;
+ const steg=t=>{if(X.id!==id||!X.c.isConnected||OGL!==X)return;if(!t0)t0=t;const s=(t-t0)/1000;if(s>D)return;ogRita(a,s,D);n++;if(n===12&&s>.42){X.q=Math.max(.45,X.q*.72);X.c.width=Math.round(X.c.width*.72);X.c.height=Math.round(X.c.height*.72)}requestAnimationFrame(steg)};ogRita(a,.02,D);requestAnimationFrame(steg);return true}catch(e){return false}}
+// gör klart de scener du brukar behöva medan appen vilar
+setTimeout(()=>{try{const L=[...new Set([...(S.lofte||[]).map(l=>l.a),...S.log.slice(-40).map(l=>l.a)].filter(a=>ACTS[a]).map(ogScen).concat('emblem'))];const nx=()=>{const k=L.shift();if(k&&ogGL()){ogProg(k);setTimeout(nx,350)}};nx()}catch(e){}},2500);
+// Det viktigaste som gärningen bygger, en gång, med nivån bara när den stiger.
+function loggFx(act){try{const a=ACTS[act];if(!a)return;const G=ger(act),efter=byggAllt(),ny=S.log.pop();let fore;try{fore=byggAllt()}finally{S.log.push(ny)}
+ const K=Object.keys(G).sort((x,y)=>G[y]-G[x]),upp=K.find(k=>byggNiva(efter[k]).lv>byggNiva(fore[k]).lv),k=upp||K[0],I=byggInfo(k),c=OGTKN[teckenFor(act)][0],DUR=upp?2.1:1.6,egen=k==='e:'+act;
+ document.querySelectorAll('.ogonblick').forEach(x=>x.remove());const el=document.createElement('div');el.className='ogonblick'+(upp?' steg':'');el.setAttribute('role','status');el.style.setProperty('--c',c);el.style.animationDuration=DUR+'s';
+ el.innerHTML=`<div class="ogtext"><b>${esc(egen?kortNamn(act):I[0])}</b><span class="r">↔ <span>${esc(I[1])}</span></span>${upp?`<span class="n">Nivå ${byggNiva(efter[k]).lv}</span>`:''}</div>`;if(!ogStart(act,el,DUR))el.insertAdjacentHTML('afterbegin',teckenSVG(act).h);
  document.body.appendChild(el);try{trDom(el)}catch(_){}
- setTimeout(()=>el.remove(),3600);if(navigator.vibrate)navigator.vibrate(12)}catch(e){}}
+ setTimeout(()=>el.remove(),DUR*1000);if(navigator.vibrate)navigator.vibrate(12)}catch(e){}}
 // Dagens fokus: en sak, vald efter vad du behöver mest just nu
 function dagensFokus(){const R=resurser(),td=today(),nu=new Date(),L=lists(nu.getDay()),alla=[...L.morgon,...L.dag,...L.kvall].filter(a=>ACTS[a]),oppna=alla.filter(a=>!done(a,td));
  const valj=(set,ext)=>{const i=oppna.find(a=>set.has(a));if(i)return i;return (ext||[]).find(a=>ACTS[a]&&!done(a,td))};
